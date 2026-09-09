@@ -4,11 +4,11 @@
 
 | 项目 | 内容 |
 |------|------|
-| 应用名称 | 觉照验证器 |
-| 英文名称 | juezhao-authenticator |
+| 应用名称 | 7X Circle 验证器 |
+| 英文名称 | 7xcircle-authenticator |
 | 应用 ID | 待分配 |
-| 包名 | com.juezhao.authenticator |
-| 版本号 | 1.0.0 |
+| 包名 | com.sevencircle.authenticator |
+| 版本号 | 1.1.0 |
 | 最低版本 | HarmonyOS NEXT |
 | 应用分类 | 工具 > 安全工具 |
 | 开发商 | Davey Wong |
@@ -23,7 +23,7 @@
 
 **中文（26-200字符）：**
 
-> 觉照验证器是一款安全的离线双因素认证器，完全兼容Google Authenticator，采用硬件级加密存储密钥，保护您的账号安全。无需网络，密钥永不离开设备。
+> 7X Circle 验证器是一款安全的离线双因素认证器，完全兼容Google Authenticator，采用硬件级加密存储密钥，保护您的账号安全。无需网络，密钥永不离开设备。
 
 **英文（26-200字符）：**
 
@@ -35,7 +35,7 @@
 
 **【基础信息】**
 
-觉照验证器是一款专为 HarmonyOS NEXT 系统开发的离线双因素认证（2FA）应用。应用完全兼容 Google Authenticator、Microsoft Authenticator 等主流验证器采用的 RFC 6238 TOTP 标准，您可以无缝迁移现有账号。
+7X Circle 验证器是一款专为 HarmonyOS NEXT 系统开发的离线双因素认证（2FA）应用。应用完全兼容 Google Authenticator、Microsoft Authenticator 等主流验证器采用的 RFC 6238 TOTP 标准，您可以无缝迁移现有账号。
 
 **【核心功能】**
 
@@ -89,18 +89,23 @@
 
 添加账号：
 1. 在目标网站开启双因素认证，获取密钥或二维码
-2. 打开觉照验证器
+2. 打开7X Circle 验证器
 3. 选择扫码或手动输入
 4. 保存后即可使用
 
 使用验证码：
-1. 打开觉照验证器
+1. 打开7X Circle 验证器
 2. 查看对应账号的 6 位验证码
 3. 在目标网站输入验证码完成验证
 
 **【版本历史】**
 
-v1.0.0（2024年）
+v1.1.0（2026年9月）
+- 品牌迁移至 7X Circle（主域 7xcircle.com）
+- 包名与密钥别名同步变更；旧版本机密钥需重新录入
+- 应用图标更新为 7X Circle 标识
+
+v1.0.0（2026年6月）
 - 首个正式版本发布
 - 支持 TOTP 验证码生成
 - 支持二维码扫描添加
@@ -119,7 +124,7 @@ v1.0.0（2024年）
 
 **Basic Information**
 
-juezhao-authenticator is an offline Two-Factor Authentication (2FA) app designed for HarmonyOS NEXT. Fully compatible with RFC 6238 TOTP standard used by Google Authenticator and Microsoft Authenticator, allowing seamless migration of existing accounts.
+7xcircle-authenticator is an offline Two-Factor Authentication (2FA) app designed for HarmonyOS NEXT. Fully compatible with RFC 6238 TOTP standard used by Google Authenticator and Microsoft Authenticator, allowing seamless migration of existing accounts.
 
 **Key Features**
 
@@ -183,13 +188,13 @@ Security: wgwcko@gmail.com
 
 ### 中文隐私政策
 
-**觉照验证器隐私政策**
+**7X Circle 验证器隐私政策**
 
 最后更新日期：2024年
 
 **一、信息收集**
 
-觉照验证器不收集任何个人信息。我们不会：
+7X Circle 验证器不收集任何个人信息。我们不会：
 - 收集您的姓名、邮箱、电话等个人信息
 - 访问您的通讯录、短信、通话记录
 - 追踪您的位置信息
@@ -225,13 +230,13 @@ Security: wgwcko@gmail.com
 
 ### English Privacy Policy
 
-**juezhao-authenticator Privacy Policy**
+**7xcircle-authenticator Privacy Policy**
 
 Last updated: 2024
 
 **1. Information Collection**
 
-juezhao-authenticator does not collect any personal information. We do not:
+7xcircle-authenticator does not collect any personal information. We do not:
 - Collect your name, email, phone number, etc.
 - Access your contacts, messages, call records
 - Track your location

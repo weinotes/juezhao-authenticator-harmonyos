@@ -21,7 +21,7 @@ jobs:
       hap_found: ${{ steps.find_hap.outputs.hap_found }}
     defaults:
       run:
-        working-directory: harmonyos/juezhao_authenticator
+        working-directory: harmonyos/sevencircle_authenticator
 
     steps:
       - name: Checkout code
@@ -108,7 +108,7 @@ jobs:
         if: steps.find_hap.outputs.hap_found == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: juezhao-authenticator-harmonyos-${{ github.ref_name }}
+          name: 7xcircle-authenticator-harmonyos-${{ github.ref_name }}
           path: ./entry/build/**/*.hap
           retention-days: 90
 
@@ -126,7 +126,7 @@ jobs:
         uses: actions/download-artifact@v4
         continue-on-error: true
         with:
-          name: juezhao-authenticator-harmonyos-${{ github.ref_name }}
+          name: 7xcircle-authenticator-harmonyos-${{ github.ref_name }}
           path: ./dist
 
       - name: Check HAP files
@@ -146,18 +146,18 @@ jobs:
           generate_release_notes: true
           files: ${{ steps.check_hap.outputs.hap_available == 'true' && './dist/**/*.hap' || '' }}
           body: |
-            ## 觉照验证器 / Juezhao Authenticator ${{ github.ref_name }}
+            ## 7X Circle 验证器 / 7X Circle Authenticator ${{ github.ref_name }}
             
             **作者 / Author**: Davey Wong  
             **平台 / Platform**: HarmonyOS NEXT  
-            **包名 / Package**: com.juezhao.authenticator  
+            **包名 / Package**: com.sevencircle.authenticator  
             
             ### 下载安装 / Installation
             
             ${{ steps.check_hap.outputs.hap_available == 'true' && '1. 下载 `.hap` 文件 / Download the `.hap` file' || '⚠️ HAP 文件需在本地使用 DevEco Studio 构建 / HAP must be built locally with DevEco Studio' }}
             
             ```bash
-            hdc install juezhao_authenticator_entry-release-signed.hap
+            hdc install sevencircle_authenticator_entry-release-signed.hap
             ```
             
             ### 安全说明 / Security
@@ -168,7 +168,7 @@ jobs:
             
             ### 变更日志 / Changelog
             
-            See [CHANGELOG.md](./harmonyos/juezhao_authenticator/CHANGELOG.md)
+            See [CHANGELOG.md](./harmonyos/sevencircle_authenticator/CHANGELOG.md)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

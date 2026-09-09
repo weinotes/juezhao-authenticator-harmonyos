@@ -3,7 +3,7 @@ import { Account } from '../models/Account';
 
 export class StorageService {
   private static readonly STORE_CONFIG: relationalStore.StoreConfig = {
-    name: 'juezhao_authenticator.db',
+    name: 'sevencircle_authenticator.db',
     securityLevel: relationalStore.SecurityLevel.S1
   };
 

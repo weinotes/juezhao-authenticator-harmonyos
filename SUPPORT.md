@@ -2,12 +2,12 @@
 
 ## 获取帮助
 
-如果您在使用觉照验证器时遇到问题，可以通过以下方式获得帮助：
+如果您在使用7X Circle 验证器时遇到问题，可以通过以下方式获得帮助：
 
 ### 常见问题
 
 **Q: 为什么应用无法安装？**
-A: 请确保您的设备运行的是 HarmonyOS NEXT 系统。觉照验证器不支持旧版鸿蒙系统。
+A: 请确保您的设备运行的是 HarmonyOS NEXT 系统。7X Circle 验证器不支持旧版鸿蒙系统。
 
 **Q: 验证码不正确怎么办？**
 A: 请检查以下内容：
@@ -24,8 +24,8 @@ A: 在旧设备上导出备份，在新设备上导入备份。请注意备份�
 ### 联系方式
 
 - 📧 邮箱：wgwcko@gmail.com
-- 🐛 GitHub Issues：https://github.com/weinotes/juezhao-authenticator-harmonyos/issues
-- 💬 讨论组：https://github.com/weinotes/juezhao-authenticator-harmonyos/discussions
+- 🐛 GitHub Issues：https://github.com/weinotes/7xcircle-authenticator-harmonyos/issues
+- 💬 讨论组：https://github.com/weinotes/7xcircle-authenticator-harmonyos/discussions
 
 ### 问题反馈
 
@@ -39,11 +39,11 @@ A: 在旧设备上导出备份，在新设备上导入备份。请注意备份�
 
 ## 贡献
 
-如果您希望帮助改进觉照验证器，请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。
+如果您希望帮助改进7X Circle 验证器，请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 赞助
 
-如果您觉得觉照验证器对您有帮助，欢迎通过以下方式支持我们：
+如果您觉得7X Circle 验证器对您有帮助，欢迎通过以下方式支持我们：
 
 - ⭐ 在 GitHub 上 Star
 - 🐛 提交 Bug 报告或功能请求

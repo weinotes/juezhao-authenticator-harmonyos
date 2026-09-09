@@ -1,4 +1,4 @@
-# 觉照验证器（HarmonyOS NEXT 版）
+# 7X Circle 验证器（HarmonyOS NEXT 版）
 
 基于 HarmonyOS NEXT 的离线双因素验证器，完全兼容 RFC 6238 标准的 TOTP 算法。
 
@@ -39,7 +39,7 @@ git push origin v1.0.0-harmonyos
 
 ```
 harmonyos/
-└── juezhao_authenticator/   # 鸿蒙项目根目录
+└── sevencircle_authenticator/   # 鸿蒙项目根目录
     ├── AppScope/
     ├── entry/               # 应用入口模块
     │   └── src/main/ets/

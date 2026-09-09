@@ -2,7 +2,7 @@ import huks from '@ohos.security.huks';
 import { BusinessError } from '@ohos.base';
 
 export class HUKSService {
-  private static readonly AES_KEY_ALIAS = 'juezhao_authenticator_aes_key';
+  private static readonly AES_KEY_ALIAS = 'sevencircle_authenticator_aes_key';
 
   static async generateKey(): Promise<void> {
     const keyAlias = this.AES_KEY_ALIAS;

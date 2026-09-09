@@ -1,0 +1,7 @@
+{
+  "name": "7xcircle-authenticator",
+  "version": "1.1.0",
+  "description": "7X Circle 验证器 - 离线双因素验证器",
+  "main": "",
+  "license": "Apache-2.0"
+}

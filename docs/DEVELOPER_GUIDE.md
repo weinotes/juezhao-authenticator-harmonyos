@@ -25,18 +25,18 @@
 
 3. **克隆项目**
    ```bash
-   git clone https://github.com/weinotes/juezhao-authenticator-harmonyos.git
+   git clone https://github.com/weinotes/7xcircle-authenticator-harmonyos.git
    ```
 
 4. **打开项目**
    - 打开 DevEco Studio
    - 选择 Open Project
-   - 选择 `harmonyos/juezhao_authenticator` 目录
+   - 选择 `harmonyos/sevencircle_authenticator` 目录
 
 ## 项目结构 | Project Structure
 
 ```
-juezhao_authenticator/
+sevencircle_authenticator/
 ├── AppScope/                           # 应用全局配置
 │   └── resources/base/element/         # 全局字符串资源
 │       └── string.json                  # 应用名称等

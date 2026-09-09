@@ -1,8 +1,10 @@
-# 觉照验证器
-# juezhao-authenticator
+# 7X Circle 验证器 | 7X Circle Authenticator
+
+> 2026-09-10 品牌迁移至 7X Circle（主域 `7xcircle.com`）。**包名与 HUKS 密钥别名已同步改名**：
+> 如果你手机上装过旧版，本机已存的验证器密钥将无法解密，需重新录入或从备份恢复。
 
 <p align="center">
-  <img src="docs/images/icon.png" width="120" alt="觉照验证器 Logo" />
+  <img src="docs/images/icon.png" width="120" alt="7X Circle 验证器 Logo" />
 </p>
 
 <p align="center">
@@ -10,11 +12,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/weinotes/juezhao-authenticator-harmonyos/releases">
-    <img src="https://img.shields.io/github/v/release/weinotes/juezhao-authenticator-harmonyos?color=007DFF" alt="Release" />
+  <a href="https://github.com/weinotes/7xcircle-authenticator-harmonyos/releases">
+    <img src="https://img.shields.io/github/v/release/weinotes/7xcircle-authenticator-harmonyos?color=007DFF" alt="Release" />
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/github/license/weinotes/juezhao-authenticator-harmonyos" alt="License" />
+    <img src="https://img.shields.io/github/license/weinotes/7xcircle-authenticator-harmonyos" alt="License" />
   </a>
   <img src="https://img.shields.io/badge/platform-HarmonyOS%20NEXT-FF512F" alt="Platform" />
 </p>
@@ -25,7 +27,7 @@
 
 **【中文】**
 
-觉照验证器是一款基于 HarmonyOS NEXT 的离线双因素认证（2FA）应用，完全兼容 Google Authenticator、Microsoft Authenticator 等主流验证器使用的 RFC 6238 TOTP 标准。
+7X Circle 验证器是一款基于 HarmonyOS NEXT 的离线双因素认证（2FA）应用，完全兼容 Google Authenticator、Microsoft Authenticator 等主流验证器使用的 RFC 6238 TOTP 标准。
 
 **核心特性：**
 - 离线运行 - 无需网络，密钥永不离开设备
@@ -41,7 +43,7 @@
 
 **【English】**
 
-觉照验证器 (juezhao-authenticator) is an offline Two-Factor Authentication (2FA) app built for HarmonyOS NEXT, fully compatible with RFC 6238 TOTP standard used by Google Authenticator and Microsoft Authenticator.
+7X Circle 验证器 (7xcircle-authenticator) is an offline Two-Factor Authentication (2FA) app built for HarmonyOS NEXT, fully compatible with RFC 6238 TOTP standard used by Google Authenticator and Microsoft Authenticator.
 
 **Key Features:**
 - Offline Operation - No network required, keys never leave device
@@ -59,9 +61,9 @@
 
 | 项目 | 中文 | English |
 |------|------|---------|
-| 应用名称 | 觉照验证器 | juezhao-authenticator |
-| 版本号 | 1.0.0 | 1.0.0 |
-| 包名 | com.juezhao.authenticator | com.juezhao.authenticator |
+| 应用名称 | 7X Circle 验证器 | 7xcircle-authenticator |
+| 版本号 | 1.1.0 | 1.1.0 |
+| 包名 | com.sevencircle.authenticator | com.sevencircle.authenticator |
 | 最低系统版本 | HarmonyOS NEXT | HarmonyOS NEXT |
 | 应用分类 | 工具 > 安全工具 | Tools > Security |
 | 字数统计 | 约 3,000 字 | Approx. 3,000 words |
@@ -72,17 +74,21 @@
 即将上架华为应用市场，敬请期待。
 
 ### 方式二：直接安装 HAP
-1. 从 [Releases](https://github.com/weinotes/juezhao-authenticator-harmonyos/releases) 下载最新 HAP 文件
+
+> ❗ **当前没有任何可下载的 HAP**：v1.0.0 Release 的附件数为 0，华为应用市场尚未上架。
+> 想立即使用请走「方式三」自行编译（需 DevEco Studio + 自己的签名证书）。
+
+1. 从 [Releases](https://github.com/weinotes/7xcircle-authenticator-harmonyos/releases) 下载最新 HAP 文件（待有人发布带附件的版本）
 2. 使用 hdc 工具安装：
 ```bash
-hdc install juezhao_authenticator_entry-release-signed.hap
+hdc install sevencircle_authenticator_entry-release-signed.hap
 ```
 
 ### 方式三：自行编译
 ```bash
 # 克隆仓库
-git clone https://github.com/weinotes/juezhao-authenticator-harmonyos.git
-cd juezhao-authenticator-harmonyos/harmonyos/juezhao_authenticator
+git clone https://github.com/weinotes/7xcircle-authenticator-harmonyos.git
+cd 7xcircle-authenticator-harmonyos/harmonyos/sevencircle_authenticator
 
 # 使用 DevEco Studio 打开并构建
 # 或使用命令行
@@ -96,11 +102,11 @@ hvigor assembleRelease
 
 **扫码添加：**
 1. 在其他验证器应用中获取二维码
-2. 打开觉照验证器 → 添加账号 → 扫描二维码
+2. 打开7X Circle 验证器 → 添加账号 → 扫描二维码
 3. 对准二维码，自动识别
 
 **手动输入：**
-1. 打开觉照验证器 → 添加账号 → 手动输入
+1. 打开7X Circle 验证器 → 添加账号 → 手动输入
 2. 输入服务名称、账号名称、密钥
 3. 点击保存
 
@@ -122,7 +128,7 @@ hvigor assembleRelease
 ## 技术架构 | Architecture
 
 ```
-juezhao_authenticator/
+sevencircle_authenticator/
 ├── entry/src/main/ets/
 │   ├── entryability/      # UIAbility 生命周期
 │   ├── models/           # 数据模型
@@ -153,7 +159,7 @@ juezhao_authenticator/
 本项目已申请知识产权保护，详见 [PATENTS.md](PATENTS.md)。
 
 ### 商标
-"觉照验证器"、"juezhao-authenticator" 及相关标识是Davey Wong的注册商标。
+"7X Circle 验证器"、"7xcircle-authenticator" 及相关标识是Davey Wong的注册商标。
 
 ### 开源许可
 本项目基于 Apache License 2.0 开源，详见 [LICENSE](LICENSE)。
@@ -196,11 +202,11 @@ juezhao_authenticator/
 ## 联系方式 | Contact
 
 - 官网：https://guangweiblog.com
-- GitHub：https://github.com/weinotes/juezhao-authenticator-harmonyos
+- GitHub：https://github.com/weinotes/7xcircle-authenticator-harmonyos
 - 邮箱：wgwcko@gmail.com
 
 ---
 
-**觉照验证器** - 让认证更安全，让隐私更自主。
+**7X Circle 验证器** - 让认证更安全，让隐私更自主。
 
-*juezhao-authenticator - Secure your digital life.*
+*7xcircle-authenticator - Secure your digital life.*

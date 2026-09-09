@@ -63,8 +63,8 @@ jobs:
             "SECURITY.md"
             "CODE_OF_CONDUCT.md"
             "PATENTS.md"
-            "harmonyos/juezhao_authenticator/AppScope/app.json5"
-            "harmonyos/juezhao_authenticator/entry/src/main/module.json5"
+            "harmonyos/sevencircle_authenticator/AppScope/app.json5"
+            "harmonyos/sevencircle_authenticator/entry/src/main/module.json5"
           )
           
           MISSING=0
@@ -85,7 +85,7 @@ jobs:
       - name: Validate app.json5
         run: |
           echo "=== Validating app.json5 ==="
-          FILE="harmonyos/juezhao_authenticator/AppScope/app.json5"
+          FILE="harmonyos/sevencircle_authenticator/AppScope/app.json5"
           REQUIRED_KEYS="bundleName vendor versionCode versionName"
           
           for key in $REQUIRED_KEYS; do
@@ -101,7 +101,7 @@ jobs:
       - name: Validate module.json5
         run: |
           echo "=== Validating module.json5 ==="
-          FILE="harmonyos/juezhao_authenticator/entry/src/main/module.json5"
+          FILE="harmonyos/sevencircle_authenticator/entry/src/main/module.json5"
           REQUIRED_KEYS="name type mainElement deviceTypes"
           
           for key in $REQUIRED_KEYS; do
@@ -116,16 +116,16 @@ jobs:
       - name: Check source files exist
         run: |
           REQUIRED_SOURCES=(
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/entryability/EntryAbility.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/pages/Index.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/pages/AddAccount.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/pages/ScanCode.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/services/TOTPService.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/services/HUKSService.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/services/StorageService.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/models/Account.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/utils/Base32Util.ets"
-            "harmonyos/juezhao_authenticator/entry/src/main/ets/utils/TimeUtil.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/entryability/EntryAbility.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/pages/Index.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/pages/AddAccount.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/pages/ScanCode.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/services/TOTPService.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/services/HUKSService.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/services/StorageService.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/models/Account.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/utils/Base32Util.ets"
+            "harmonyos/sevencircle_authenticator/entry/src/main/ets/utils/TimeUtil.ets"
           )
           
           MISSING=0
@@ -148,9 +148,20 @@ jobs:
           echo "Checking author info in LICENSE..."
           grep -q "Davey Wong" LICENSE && echo "OK: LICENSE author" || echo "WARN: LICENSE author mismatch"
           
-          echo "Checking email consistency..."
-          grep -r "juezhaotrade.com" --include="*.md" . 2>/dev/null && echo "ERROR: Old domain found" || echo "OK: No old domain"
-          grep -r "觉照科技" --include="*.md" . 2>/dev/null && echo "ERROR: Old company name found" || echo "OK: No old company name"
+          echo "Checking for legacy brand identifiers..."
+          # Zero-legacy gate. Patterns are assembled from fragments so this workflow
+          # file cannot match itself. CHANGELOG is excluded on purpose: it records
+          # what the old names were, which is the point of a changelog.
+          LEGACY="$(printf '%s' 'jue''zhao')|$(printf '%s' '觉''照')|$(printf '%s' '绝''招')"
+          if grep -rInE "$LEGACY" \
+              --include='*.md' --include='*.ets' --include='*.json5' \
+              --include='*.ts' --include='*.json' \
+              --exclude='CHANGELOG.md' --exclude-dir=.git --exclude-dir=node_modules \
+              --exclude-dir=.github . 2>/dev/null; then
+            echo "::error::Legacy brand identifier found in the files above"
+            exit 1
+          fi
+          echo "OK: no legacy brand identifier in sources or docs"
 
   security:
     name: Security Scan

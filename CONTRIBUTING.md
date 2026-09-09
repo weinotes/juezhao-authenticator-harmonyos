@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢您对觉照验证器项目的关注！我们欢迎各种形式的贡献，包括但不限于：
+感谢您对7X Circle 验证器项目的关注！我们欢迎各种形式的贡献，包括但不限于：
 
 - 🐛 Bug 修复
 - ✨ 新功能
@@ -23,21 +23,21 @@
 # 1. Fork 本仓库
 
 # 2. 克隆你的 Fork
-git clone https://github.com/YOUR_USERNAME/juezhao-authenticator-harmonyos.git
-cd juezhao-authenticator-harmonyos
+git clone https://github.com/YOUR_USERNAME/7xcircle-authenticator-harmonyos.git
+cd 7xcircle-authenticator-harmonyos
 
 # 3. 添加上游仓库
-git remote add upstream https://github.com/weinotes/juezhao-authenticator-harmonyos.git
+git remote add upstream https://github.com/weinotes/7xcircle-authenticator-harmonyos.git
 
 # 4. 创建开发分支
 git checkout -b feature/your-feature-name
 
 # 5. 安装依赖
-cd harmonyos/juezhao_authenticator
+cd harmonyos/sevencircle_authenticator
 ohpm install
 
 # 6. 开始开发
-# 使用 DevEco Studio 打开 harmonyos/juezhao_authenticator 目录
+# 使用 DevEco Studio 打开 harmonyos/sevencircle_authenticator 目录
 
 # 7. 构建测试
 hvigor assembleDebug

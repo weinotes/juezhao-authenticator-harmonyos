@@ -124,7 +124,7 @@ struct Index {
       .height('100%')
       .backgroundColor('#FFFFFF')
     }
-    .title('觉照验证器')
+    .title('7X Circle 验证器')
     .titleMode(NavigationTitleMode.InLine)
   }
 }
